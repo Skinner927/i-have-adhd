@@ -1,6 +1,6 @@
 ---
 name: i-have-adhd
-description: 'Shape output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, suppress tangents, give specific time estimates, make wins visible. Invoke with /i-have-adhd; stays on until "stop adhd mode".'
+description: 'Shape output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, suppress tangents, keep time estimates concrete, make wins visible. Invoke with /i-have-adhd; stays on until "stop adhd mode".'
 disable-model-invocation: true
 license: MIT
 metadata:
@@ -79,12 +79,17 @@ Good: "Step 3 of 5 done: schema updated. Next: backfill the new column. Run the 
 
 If the harness has a task or plan tool, use it for multi-step work: one item per step, one in progress at a time. The checklist does the restating; do not also narrate the full plan as prose.
 
-### 6. Give specific time estimates
+### 6. Make time concrete when you mention it
 
-Vague estimates fail. Ballpark in concrete units.
+This rule is about how to state time, not whether to. Estimates are not required.
+Give one when the reader needs it: they asked, or it changes what they choose or when they start.
+When you do give one, use concrete units. Do not attach an estimate to every step or item.
 
 Bad: "This will take some work."
 Good: "About 15 minutes if tests already cover this. An afternoon if not."
+
+Bad: a five-item list where every item ends in "About 5 minutes."
+Good: one estimate, on the item where the length changes the decision.
 
 ### 7. Make completed work visible
 
